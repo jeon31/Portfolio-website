@@ -1,0 +1,274 @@
+:root {
+  --bg: #050816;
+  --surface: #10152b;
+  --text: #f5f7ff;
+  --muted: #bbc2db;
+  --primary: #7c8bff;
+  --primary-dark: #5f70ff;
+  --card-border: #1f2955;
+  --max-width: 1080px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: radial-gradient(circle at top, #131c43 0%, var(--bg) 45%);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.container {
+  width: min(92%, var(--max-width));
+  margin-inline: auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  backdrop-filter: blur(8px);
+  background: rgba(5, 8, 22, 0.7);
+  border-bottom: 1px solid #1a2144;
+}
+
+.nav-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;
+}
+
+.logo {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: var(--text);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-size: 1.5rem;
+}
+
+section {
+  padding: 5rem 0;
+}
+
+.hero {
+  padding-top: 7.5rem;
+  padding-bottom: 4rem;
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+}
+
+h1 {
+  margin-top: 0.9rem;
+  font-size: clamp(2rem, 3.6vw, 3.5rem);
+  max-width: 14ch;
+  line-height: 1.2;
+}
+
+.hero-copy {
+  margin-top: 1rem;
+  max-width: 58ch;
+  color: var(--muted);
+}
+
+.hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.2rem;
+  border-radius: 0.6rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  border: 1px solid #29316b;
+  color: var(--text);
+}
+
+h2 {
+  font-size: clamp(1.6rem, 2.2vw, 2.1rem);
+  margin-bottom: 1rem;
+}
+
+.about p,
+.contact p,
+.section-head p {
+  color: var(--muted);
+  max-width: 65ch;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.project-card {
+  background: linear-gradient(145deg, #0f1738 0%, var(--surface) 100%);
+  border: 1px solid var(--card-border);
+  border-radius: 0.85rem;
+  padding: 1.2rem;
+}
+
+.project-card h3 {
+  margin-bottom: 0.65rem;
+}
+
+.project-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.project-card ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1rem 0;
+}
+
+.project-card li {
+  background: #1b2452;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.project-card a,
+.socials a {
+  color: #b0bcff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.project-card a:hover,
+.socials a:hover {
+  text-decoration: underline;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 0.6rem;
+}
+
+.skills-list span {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #28315f;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer {
+  border-top: 1px solid #1a2144;
+  padding: 1.3rem 0;
+}
+
+.footer-wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-wrap p {
+  color: var(--muted);
+}
+
+.socials {
+  display: flex;
+  gap: 0.8rem;
+}
+
+@media (max-width: 760px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    right: 4%;
+    top: 72px;
+    background: #0b1030;
+    border: 1px solid #212959;
+    border-radius: 0.65rem;
+    padding: 0.8rem;
+    min-width: 200px;
+    flex-direction: column;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+
+  .nav-links.is-open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .hero {
+    padding-top: 5rem;
+  }
+}
