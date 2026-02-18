@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio website for Alex Carter, a web developer focused on building clean and performant web experiences."
+    />
+    <title>Alex Carter | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#home">Alex Carter</a>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <p class="eyebrow">Web Developer & Designer</p>
+        <h1>Hi, I'm Alex. I create polished digital experiences.</h1>
+        <p class="hero-copy">
+          I build responsive, accessible websites and web apps that help people and
+          businesses stand out online.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+        </div>
+      </section>
+
+      <section class="about container" id="about">
+        <h2>About Me</h2>
+        <p>
+          I'm a frontend-focused developer with a passion for clean design systems,
+          scalable code, and thoughtful user experiences. I enjoy taking products
+          from idea to launch and continuously refining them with data and feedback.
+        </p>
+      </section>
+
+      <section class="projects container" id="projects">
+        <div class="section-head">
+          <h2>Featured Projects</h2>
+          <p>A few examples of my recent work.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>StudioFlow</h3>
+            <p>
+              A booking and client management dashboard for creative studios with
+              real-time scheduling and analytics.
+            </p>
+            <ul>
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+            </ul>
+            <a href="#" aria-label="View StudioFlow project">View Case Study</a>
+          </article>
+
+          <article class="project-card">
+            <h3>TrailTracker</h3>
+            <p>
+              Mobile-first web app for hikers to map routes, save trips, and share
+              adventures with the community.
+            </p>
+            <ul>
+              <li>Next.js</li>
+              <li>PostgreSQL</li>
+              <li>Mapbox</li>
+            </ul>
+            <a href="#" aria-label="View TrailTracker project">View Case Study</a>
+          </article>
+
+          <article class="project-card">
+            <h3>LaunchPad Marketing</h3>
+            <p>
+              Conversion-focused marketing site redesign that improved lead form
+              completion by 38%.
+            </p>
+            <ul>
+              <li>Figma</li>
+              <li>Webflow</li>
+              <li>A/B Testing</li>
+            </ul>
+            <a href="#" aria-label="View LaunchPad Marketing project">View Case Study</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills container" id="skills">
+        <h2>Skills</h2>
+        <div class="skills-list">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>Tailwind CSS</span>
+          <span>Git & GitHub</span>
+          <span>Performance Optimization</span>
+          <span>Accessibility (WCAG)</span>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact">
+        <h2>Let's Work Together</h2>
+        <p>
+          Have a project in mind or want to connect? I'd love to hear from you.
+        </p>
+        <a class="btn btn-primary" href="mailto:alex@example.com">alex@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Alex Carter. All rights reserved.</p>
+        <div class="socials">
+          <a href="#" aria-label="Visit LinkedIn profile">LinkedIn</a>
+          <a href="#" aria-label="Visit GitHub profile">GitHub</a>
+          <a href="#" aria-label="Visit X profile">X</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
